@@ -1,0 +1,46 @@
+.about__grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(30px, 4vw, 60px);
+  align-items: start;
+}
+
+.about__text {
+  margin: 22px 0 0;
+  max-width: 56ch;
+  font-size: 17px;
+  line-height: 1.72;
+  color: var(--text-muted);
+  text-wrap: pretty;
+}
+.about__text + .about__text { margin-top: 16px; }
+
+.about__cards { display: grid; gap: 16px; }
+
+.about__stat {
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  background: linear-gradient(150deg, rgba(139, 92, 246, 0.16), rgba(255, 255, 255, 0.02));
+}
+
+.about__stat-number {
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--purple-pale);
+}
+.about__stat-label { margin-top: 10px; font-size: 15px; color: var(--text); }
+.about__stat-hint { margin-top: 4px; font-size: 13.5px; color: var(--text-dim); }
+
+.about__focus {
+  padding: 24px 28px;
+  border-radius: 18px;
+  border: 1px solid var(--surface-line);
+  background: var(--surface);
+}
+.about__focus-title { font-size: 15px; color: var(--text); }
+.about__focus-text { margin-top: 8px; font-size: 14.5px; line-height: 1.6; color: var(--text-muted); }
